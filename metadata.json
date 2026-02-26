@@ -1,0 +1,5 @@
+{
+  "name": "Camasi 1000 - Programador de Produção",
+  "description": "Sistema especializado para programação da máquina Camasi 1000, integrando bases de componentes, matéria-prima e estoque de bobinas com geração de relatórios de produção em PDF.",
+  "requestFramePermissions": []
+}

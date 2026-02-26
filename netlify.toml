@@ -1,0 +1,5 @@
+﻿# Configuração do Netlify
+[build]
+  command = "npm install && npm run build"
+  functions = "netlify/functions"
+  publish = "dist"
